@@ -3,7 +3,7 @@ module github.com/crgimenes/linefire-skirmish
 go 1.27.4
 
 require (
-	github.com/crgimenes/glaze v0.0.87
+	github.com/crgimenes/glaze v0.0.88
 	github.com/crgimenes/linefire v0.0.65
 	github.com/ebitengine/purego v0.11.3
 	github.com/hajimehoshi/ebiten/v2 v2.10.6
