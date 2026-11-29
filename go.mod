@@ -3,17 +3,17 @@ module github.com/crgimenes/linefire-skirmish
 go 1.27.4
 
 require (
-	github.com/crgimenes/glaze v0.0.86
-	github.com/crgimenes/linefire v0.0.64
+	github.com/crgimenes/glaze v0.0.87
+	github.com/crgimenes/linefire v0.0.65
 	github.com/ebitengine/purego v0.11.3
 	github.com/hajimehoshi/ebiten/v2 v2.10.6
 )
 
 require (
-	github.com/crgimenes/devengine v0.0.17 // indirect
+	github.com/crgimenes/devengine v0.0.18 // indirect
 	github.com/crgimenes/filo v0.1.5 // indirect
-	github.com/crgimenes/gion v0.0.12 // indirect
-	github.com/crgimenes/minigui v0.1.16 // indirect
+	github.com/crgimenes/gion v0.0.13 // indirect
+	github.com/crgimenes/minigui v0.1.17 // indirect
 	github.com/crgimenes/native v0.1.18 // indirect
 	github.com/ebitengine/gomobile v0.0.0-20260820040257-d11f821a26a6 // indirect
 	github.com/ebitengine/hideconsole v1.0.0 // indirect
@@ -21,7 +21,7 @@ require (
 	github.com/go-text/typesetting v0.3.5 // indirect
 	github.com/hajimehoshi/go-mp3 v0.3.4 // indirect
 	github.com/jfreymuth/pulse v0.1.3 // indirect
-	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
+	github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592 // indirect
 	golang.org/x/image v0.48.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
